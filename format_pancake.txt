@@ -1,1 +1,0 @@
-['ts', 'periodStartUnix', 'liquidity', 'sqrtPrice', 'tick', 'token0Price', 'token1Price', 'tvlUSD', 'volumeToken0', 'volumeToken1', 'volumeUSD', 'feesUSD', 'txCount', 'open', 'high', 'low', 'close', 'feeGrowthGlobal0X128', 'feeGrowthGlobal1X128', 'is_missing_hour', 'datetime_utc', 'pool_address', 'fee_tier', 'token0_symbol', 'token1_symbol', 'token0_decimals', 'token1_decimals']
